@@ -1,0 +1,209 @@
+[
+  {
+    "id": "antiheroes-01-breaking-bad",
+    "show": "Breaking Bad",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 1,
+    "thumb": "assets/wall/antiheroes-01-breaking-bad-thumb.webp",
+    "full": "assets/wall/antiheroes-01-breaking-bad-full.webp",
+    "alt": "Breaking Bad: Walter White admired, Skyler White disliked"
+  },
+  {
+    "id": "antiheroes-02-mad-men",
+    "show": "Mad Men",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 2,
+    "thumb": "assets/wall/antiheroes-02-mad-men-thumb.webp",
+    "full": "assets/wall/antiheroes-02-mad-men-full.webp",
+    "alt": "Mad Men: Don Draper admired, Betty Draper disliked"
+  },
+  {
+    "id": "antiheroes-03-sons-of-anarchy",
+    "show": "Sons of Anarchy",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 3,
+    "thumb": "assets/wall/antiheroes-03-sons-of-anarchy-thumb.webp",
+    "full": "assets/wall/antiheroes-03-sons-of-anarchy-full.webp",
+    "alt": "Sons of Anarchy: Jax Teller excused, Tara Knowles disliked"
+  },
+  {
+    "id": "antiheroes-04-the-walking-dead",
+    "show": "The Walking Dead",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 4,
+    "thumb": "assets/wall/antiheroes-04-the-walking-dead-thumb.webp",
+    "full": "assets/wall/antiheroes-04-the-walking-dead-full.webp",
+    "alt": "The Walking Dead: Shane Walsh defended, Lori Grimes disliked"
+  },
+  {
+    "id": "antiheroes-05-lost",
+    "show": "Lost",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 5,
+    "thumb": "assets/wall/antiheroes-05-lost-thumb.webp",
+    "full": "assets/wall/antiheroes-05-lost-full.webp",
+    "alt": "Lost: James \"Sawyer\" Ford admired, Kate Austen disliked"
+  },
+  {
+    "id": "antiheroes-06-succession",
+    "show": "Succession",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 6,
+    "thumb": "assets/wall/antiheroes-06-succession-thumb.webp",
+    "full": "assets/wall/antiheroes-06-succession-full.webp",
+    "alt": "Succession: Kendall Roy adored, Shiv Roy divided"
+  },
+  {
+    "id": "antiheroes-07-house-of-the-dragon",
+    "show": "House of the Dragon",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 7,
+    "thumb": "assets/wall/antiheroes-07-house-of-the-dragon-thumb.webp",
+    "full": "assets/wall/antiheroes-07-house-of-the-dragon-full.webp",
+    "alt": "House of the Dragon: Daemon Targaryen adored, Alicent Hightower divided"
+  },
+  {
+    "id": "antiheroes-08-game-of-thrones",
+    "show": "Game of Thrones",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 8,
+    "thumb": "assets/wall/antiheroes-08-game-of-thrones-thumb.webp",
+    "full": "assets/wall/antiheroes-08-game-of-thrones-full.webp",
+    "alt": "Game of Thrones: Jaime Lannister admired, Daenerys Targaryen divided"
+  },
+  {
+    "id": "antiheroes-09-better-call-saul",
+    "show": "Better Call Saul",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 9,
+    "thumb": "assets/wall/antiheroes-09-better-call-saul-thumb.webp",
+    "full": "assets/wall/antiheroes-09-better-call-saul-full.webp",
+    "alt": "Better Call Saul: Jimmy McGill favorite, Kim Wexler beloved"
+  },
+  {
+    "id": "antiheroes-10-girls",
+    "show": "Girls",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 10,
+    "thumb": "assets/wall/antiheroes-10-girls-thumb.webp",
+    "full": "assets/wall/antiheroes-10-girls-full.webp",
+    "alt": "Girls: Hannah Horvath"
+  },
+  {
+    "id": "antiheroes-11-orange-is-the-new-black",
+    "show": "Orange Is the New Black",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 11,
+    "thumb": "assets/wall/antiheroes-11-orange-is-the-new-black-thumb.webp",
+    "full": "assets/wall/antiheroes-11-orange-is-the-new-black-full.webp",
+    "alt": "Orange Is the New Black: Piper Chapman resented"
+  },
+  {
+    "id": "antiheroes-12-sex-and-the-city",
+    "show": "Sex and the City",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 12,
+    "thumb": "assets/wall/antiheroes-12-sex-and-the-city-thumb.webp",
+    "full": "assets/wall/antiheroes-12-sex-and-the-city-full.webp",
+    "alt": "Sex and the City: Carrie Bradshaw disliked"
+  },
+  {
+    "id": "antiheroes-13-homeland",
+    "show": "Homeland",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 13,
+    "thumb": "assets/wall/antiheroes-13-homeland-thumb.webp",
+    "full": "assets/wall/antiheroes-13-homeland-full.webp",
+    "alt": "Homeland: Carrie Mathison"
+  },
+  {
+    "id": "antiheroes-14-ozark",
+    "show": "Ozark",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 14,
+    "thumb": "assets/wall/antiheroes-14-ozark-thumb.webp",
+    "full": "assets/wall/antiheroes-14-ozark-full.webp",
+    "alt": "Ozark: Wendy Byrde despised"
+  },
+  {
+    "id": "antiheroes-15-big-little-lies",
+    "show": "Big Little Lies",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 15,
+    "thumb": "assets/wall/antiheroes-15-big-little-lies-thumb.webp",
+    "full": "assets/wall/antiheroes-15-big-little-lies-full.webp",
+    "alt": "Big Little Lies: Renata Klein turned around"
+  },
+  {
+    "id": "antiheroes-16-the-sopranos",
+    "show": "The Sopranos",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 16,
+    "thumb": "assets/wall/antiheroes-16-the-sopranos-thumb.webp",
+    "full": "assets/wall/antiheroes-16-the-sopranos-full.webp",
+    "alt": "The Sopranos: Tony Soprano loved"
+  },
+  {
+    "id": "antiheroes-17-the-shield",
+    "show": "The Shield",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 17,
+    "thumb": "assets/wall/antiheroes-17-the-shield-thumb.webp",
+    "full": "assets/wall/antiheroes-17-the-shield-full.webp",
+    "alt": "The Shield: Vic Mackey rooted for"
+  },
+  {
+    "id": "antiheroes-18-the-vampire-diaries",
+    "show": "The Vampire Diaries",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 18,
+    "thumb": "assets/wall/antiheroes-18-the-vampire-diaries-thumb.webp",
+    "full": "assets/wall/antiheroes-18-the-vampire-diaries-full.webp",
+    "alt": "The Vampire Diaries: Damon Salvatore adored"
+  },
+  {
+    "id": "antiheroes-19-you",
+    "show": "You",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 19,
+    "thumb": "assets/wall/antiheroes-19-you-thumb.webp",
+    "full": "assets/wall/antiheroes-19-you-full.webp",
+    "alt": "You: Joe Goldberg romanticized"
+  },
+  {
+    "id": "antiheroes-20-the-wire",
+    "show": "The Wire",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 20,
+    "thumb": "assets/wall/antiheroes-20-the-wire-thumb.webp",
+    "full": "assets/wall/antiheroes-20-the-wire-full.webp",
+    "alt": "The Wire: Omar Little admired"
+  },
+  {
+    "id": "antiheroes-21-dexter",
+    "show": "Dexter",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 21,
+    "thumb": "assets/wall/antiheroes-21-dexter-thumb.webp",
+    "full": "assets/wall/antiheroes-21-dexter-full.webp",
+    "alt": "Dexter: Dexter Morgan divided"
+  },
+  {
+    "id": "antiheroes-22-killing-eve",
+    "show": "Killing Eve",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 22,
+    "thumb": "assets/wall/antiheroes-22-killing-eve-thumb.webp",
+    "full": "assets/wall/antiheroes-22-killing-eve-full.webp",
+    "alt": "Killing Eve: Villanelle mourned"
+  },
+  {
+    "id": "antiheroes-23-fleabag",
+    "show": "Fleabag",
+    "pdf": "pdfs/antiheroes.pdf",
+    "page": 23,
+    "thumb": "assets/wall/antiheroes-23-fleabag-thumb.webp",
+    "full": "assets/wall/antiheroes-23-fleabag-full.webp",
+    "alt": "Fleabag: Fleabag divided"
+  }
+]

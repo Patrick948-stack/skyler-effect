@@ -1,0 +1,180 @@
+/* ==========================================================
+   Motion: one place for every speed and curve on the site.
+   Tweak the tokens below; every page reads them.
+   Rules: only transform, opacity, clip-path and small filter changes are animated.
+   Reduced motion: everything becomes an instant state (see the end of this file).
+   ========================================================== */
+
+:root {
+  /* curves */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  /* durations */
+  --dur-micro: 150ms;     /* press, hover feedback */
+  --dur-ui: 300ms;        /* menus, header, cards */
+  --dur-reveal: 600ms;    /* scroll reveals */
+  --dur-scene: 900ms;     /* scene entrances */
+  /* stagger between siblings (max 8 items, then the rest arrive together) */
+  --stagger: 60ms;
+  /* distances */
+  --rise: 16px;
+  --lift: 4px;
+  --seam: var(--accent, #2f7a4a);
+}
+
+/* ---------- page cross-fade (View Transitions; plain fade fallback in motion.js) ---------- */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--dur-ui); animation-timing-function: var(--ease-in-out); }
+::view-transition-group(nav-ink) { animation-duration: var(--dur-ui); animation-timing-function: var(--ease-out); }
+html.mt-leaving body { opacity: 0; transition: opacity var(--dur-micro) var(--ease-in-out); }
+html.mt-arriving body { animation: mt-fade-in var(--dur-ui) var(--ease-out) both; }
+@keyframes mt-fade-in { from { opacity: 0; } }
+
+/* ---------- scroll progress hairline ---------- */
+.mt-progress {
+  position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 300;
+  background: var(--seam); transform-origin: 0 50%; transform: scaleX(0);
+  pointer-events: none;
+}
+
+/* ---------- header: sticky, hides on the way down, returns on the way up ---------- */
+.frame { overflow: hidden; overflow: clip; }      /* clip (not hidden) lets the header stick */
+.site-header {
+  position: sticky; top: 0;
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+.site-header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: rgba(12, 13, 13, .72);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  opacity: 0; transition: opacity var(--dur-micro) linear;
+}
+.site-header.mt-scrolled { color: #fff; }
+.site-header.mt-scrolled::before { opacity: 1; }
+.site-header.mt-hidden { transform: translateY(-105%); }
+.site-header:focus-within { transform: none; }    /* never hide the header while the keyboard is in it */
+
+/* menu: the active underline is one bar that slides between items */
+.nav-links { position: relative; }
+.nav-links a[aria-current="page"] { text-decoration: none; }
+.nav-ink {
+  position: absolute; left: 0; bottom: 3px; height: 2px; width: 1px;
+  background: var(--accent); border-radius: 2px; pointer-events: none;
+  transform-origin: 0 50%;
+  view-transition-name: nav-ink;
+}
+@media (max-width: 820px) { .nav-ink { display: none; } .nav-links a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 6px; } }
+
+/* ---------- reveal on scroll (only once JS has marked the page) ---------- */
+html.mt [data-reveal]:not(.is-in) { opacity: 0; transform: translateY(var(--rise)); }
+html.mt [data-reveal] {
+  transition: opacity var(--dur-reveal) var(--ease-out) var(--rd, 0ms), transform var(--dur-reveal) var(--ease-out) var(--rd, 0ms);
+}
+html.mt [data-reveal="left"]:not(.is-in) { transform: translateX(-24px); }
+html.mt [data-reveal="right"]:not(.is-in) { transform: translateX(24px); }
+html.mt [data-reveal="left"], html.mt [data-reveal="right"] { transition-duration: var(--dur-scene); }
+/* once revealed, drop the transform entirely so nothing keeps its own layer */
+html.mt [data-reveal].is-done { transition: none; transform: none; }
+
+/* headlines: line by line from behind a mask */
+.mt-w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.mt-w > span { display: inline-block; }
+html.mt [data-reveal="lines"]:not(.is-in) { opacity: 1; transform: none; }
+html.mt [data-reveal="lines"]:not(.is-in) .mt-w > span { transform: translateY(105%); }
+html.mt [data-reveal="lines"] .mt-w > span { transition: transform var(--dur-reveal) var(--ease-out) calc(var(--line, 0) * var(--stagger) * 1.5 + var(--rd, 0ms)); }
+
+/* ---------- the seam: a 1px green line that draws down between major sections ---------- */
+.mt-seam-host { position: relative; }
+.mt-seam-host::before {
+  content: ""; position: absolute; left: 50%; width: 1px; top: calc(-1 * var(--seam-gap, 72px)); height: var(--seam-gap, 72px);
+  background: linear-gradient(var(--seam), color-mix(in srgb, var(--seam) 30%, transparent));
+  transform-origin: 50% 0; transform: scaleY(0); pointer-events: none;
+  transition: transform var(--dur-scene) var(--ease-in-out);
+}
+.mt-seam-host.mt-seam-on::before { transform: scaleY(1); }
+
+/* ---------- buttons and pills ---------- */
+.pill, .scr-pill, .corner-card { position: relative; isolation: isolate; }
+.pill {
+  transition: color var(--dur-micro), border-color var(--dur-micro), transform var(--dur-micro) var(--ease-out), translate var(--dur-ui) var(--ease-out);
+  translate: var(--mag-x, 0) var(--mag-y, 0);
+}
+/* fill sweep */
+.pill::before {
+  content: ""; position: absolute; inset: -1.5px; border-radius: inherit; z-index: -1;
+  transform: scaleX(0); transform-origin: 0 50%;
+  transition: transform var(--dur-ui) var(--ease-out);
+  pointer-events: none;
+}
+.pill-filled::before { background: var(--accent-strong); }
+.pill-outline::before { background: rgba(127, 127, 127, .16); }
+.pill-filled:hover { background: var(--accent); }
+.pill-outline:hover { background: transparent; }
+.pill:hover::before { transform: scaleX(1); }
+.pill:active { transform: scale(.97); }
+/* animated focus ring */
+.pill::after, .corner-card::after, .scr-pill::after {
+  content: ""; position: absolute; inset: -5px; border-radius: inherit; pointer-events: none;
+  border: 2px solid var(--accent); opacity: 0; transform: scale(1.06);
+  transition: opacity var(--dur-micro) linear, transform var(--dur-ui) var(--ease-out);
+}
+.pill:focus-visible, .corner-card:focus-visible, .scr-pill:focus-visible { outline: none; }
+.pill:focus-visible::after, .corner-card:focus-visible::after, .scr-pill:focus-visible::after { opacity: 1; transform: scale(1); }
+@media (forced-colors: active) { .pill:focus-visible, .corner-card:focus-visible, .scr-pill:focus-visible { outline: 2px solid; } }
+/* arrow nudge */
+.mt-arrow { display: inline-block; transition: transform var(--dur-ui) var(--ease-out); }
+a:hover .mt-arrow, button:hover .mt-arrow, a:focus-visible .mt-arrow { transform: translateX(3px); }
+a:hover .mt-arrow.up, button:hover .mt-arrow.up { transform: translateY(-3px); }
+a:hover .mt-arrow.diag, a:focus-visible .mt-arrow.diag { transform: translate(2px, -2px); }
+
+/* ---------- links: underline draws left to right ---------- */
+.src a, .item-link a, .site-footer a, .leave {
+  text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px; position: relative;
+}
+.src a::after, .item-link a::after, .site-footer a::after, .leave::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: currentColor;
+  transform: scaleX(0); transform-origin: 0 50%; transition: transform var(--dur-ui) var(--ease-out); pointer-events: none;
+}
+.src a:hover::after, .item-link a:hover::after, .site-footer a:hover::after, .leave:hover::after,
+.src a:focus-visible::after, .item-link a:focus-visible::after, .site-footer a:focus-visible::after { transform: scaleX(1); }
+
+/* ---------- cards and tiles: lift, soft shadow, cursor spotlight ---------- */
+.tile, .test-card, .corner-card, .try-card, .limits-card { position: relative; isolation: isolate; }
+.tile, .test-card, .corner-card {
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+.tile::after, .test-card::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; pointer-events: none;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .10); opacity: 0;
+  transition: opacity var(--dur-ui) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover, .test-card:hover, .corner-card:hover { transform: translateY(calc(-1 * var(--lift))); }
+  .tile:hover::after, .test-card:hover::after { opacity: 1; }
+  .tile::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; pointer-events: none;
+    background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(47, 122, 74, .10), transparent 70%);
+    opacity: 0; transition: opacity var(--dur-ui) var(--ease-out);
+  }
+  .tile:hover::before { opacity: 1; }
+}
+/* touch: the same feedback on press */
+@media (hover: none) {
+  .tile:active, .test-card:active, .corner-card:active { transform: translateY(calc(-1 * var(--lift))); }
+  .tile:active::after, .test-card:active::after { opacity: 1; }
+}
+
+/* ---------- ambient loops pause when off-screen or the tab is hidden ---------- */
+.mt-paused, .mt-paused *, .mt-paused::before, .mt-paused::after { animation-play-state: paused !important; }
+
+/* ---------- reduced motion: instant states, no movement ---------- */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  html.mt [data-reveal]:not(.is-in), html.mt [data-reveal="lines"]:not(.is-in) .mt-w > span { opacity: 1 !important; transform: none !important; }
+  .site-header.mt-hidden { transform: none; }
+  .pill, .tile, .test-card, .corner-card { translate: none !important; }
+  .tile:hover, .test-card:hover, .corner-card:hover, .tile:active, .test-card:active { transform: none !important; }
+  .mt-seam-host::before { transform: scaleY(1); }
+  .mt-progress { display: none; }
+}

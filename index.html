@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Skyler Effect</title>
+  <meta name="description" content="Judged by different standards: challenging the double standard that audiences and the film and TV industry apply to female antiheroes. We empathize with Walter deciding to start a meth empire. How often do we consider why Skyler felt obliged to protect him?">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <script src="js/motion.js"></script>
+  <script>
+    // Home intro: once per visit, never with reduced motion. Hide the pieces before first paint;
+    // js/home.js plays them in. Safety net: never stay hidden longer than 3 s.
+    try {
+      if (!sessionStorage.getItem("mt-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("mt-intro");
+        setTimeout(function () { document.documentElement.classList.remove("mt-intro"); }, 3000);
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <div class="frame home">
+    <header class="site-header">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">Sk</span>The Skyler Effect</a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/test.html">Test</a></li>
+          <li><a href="pages/issue.html">Issue</a></li>
+          <li><a href="pages/solution.html">Solution</a></li>
+          <li><a href="pages/more.html">More</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <!-- The whole image always shows: both faces and both name labels stay uncropped. -->
+      <figure class="hero-figure">
+        <div class="hero-depth">
+          <img class="hero-img" src="assets/images/hero.jpg" width="1672" height="941"
+               alt="Walter White in a yellow suit on the left, Skyler White on a pile of money on the right.">
+        </div>
+      </figure>
+
+      <div class="hero-bottom">
+        <div class="hero-text">
+          <h1><span class="hl">Judged by</span> <span class="hl">different standards</span></h1>
+          <p class="hero-tagline"><span class="tl">Challenging the double standard that</span> <span class="tl">audiences and the film and TV industry</span> <span class="tl">apply to female antiheroes</span></p>
+          <p class="hero-sub">We empathize with Walter deciding to start a meth empire to provide for his family before his death. How often do we consider why his wife, Skyler, felt obliged to protect her husband from law enforcement by laundering his drug money? Before we judge our next antihero, let’s give the male and female characters the same chance to be understood.</p>
+          <div class="hero-buttons">
+            <a class="pill pill-outline" href="pages/about.html">Learn more</a>
+            <a class="pill pill-filled" href="pages/test.html#quick">Quick test</a>
+            <a class="pill pill-outline" href="pages/issue.html">Explore the evidence</a>
+          </div>
+        </div>
+        <span class="scroll-cue" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+      </div>
+    </main>
+
+    <footer class="site-footer"><p class="footer-links"><a href="pages/about.html">About this project</a> · <a href="pages/works-cited.html">Works Cited</a></p></footer>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

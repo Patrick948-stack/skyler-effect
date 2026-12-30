@@ -1,0 +1,137 @@
+{
+ "_note": "More page copy, from PLAN.md. `link` is the position in the matching list of data/sources.json `more`; the URL is filled in by tools/build-data.py.",
+ "lists": [
+  {
+   "key": "for_you",
+   "title": "Read, for you",
+   "items": [
+    {
+     "tag": "Paper",
+     "who": "Carnes et al. (2015)",
+     "title": "Breaking the gender bias habit.",
+     "line": "A workshop trial.",
+     "link": 0,
+     "supports": "A workplace trial of habit-breaking training; background for “Break the habit” on Solution (not about TV)."
+    },
+    {
+     "tag": "Paper",
+     "who": "Devine et al. (2012)",
+     "title": "Long-term reduction in implicit race bias.",
+     "line": "The habit-breaking method.",
+     "link": 1,
+     "supports": "The original habit-breaking method that “Break the habit” builds on (a race-bias study)."
+    },
+    {
+     "tag": "Paper",
+     "who": "Todd et al. (2011)",
+     "title": "Perspective taking combats bias.",
+     "line": "Imagining their view.",
+     "link": 2,
+     "supports": "Perspective-taking in race-bias studies; the evidence is mixed, so it is not a step on Solution."
+    },
+    {
+     "tag": "Essay",
+     "who": "Gunn (2013)",
+     "title": "I Have a Character Issue.",
+     "line": "The actress's side.",
+     "link": 3,
+     "linkLabel": "Rolling Stone summary",
+     "note": "the NYT original may be paywalled",
+     "supports": "The About page: the backlash Anna Gunn described."
+    },
+    {
+     "tag": "Paper",
+     "who": "Forscher et al. (2019)",
+     "title": "Procedures to change implicit measures.",
+     "line": "What the evidence cannot yet show.",
+     "link": 4,
+     "supports": "Background: what bias training can and can't yet show."
+    }
+   ]
+  },
+  {
+   "key": "for_industry",
+   "title": "Use, for industry",
+   "items": [
+    {
+     "tag": "Report",
+     "who": "Lauzen",
+     "title": "Boxed In 2024-25.",
+     "line": "Women on and off screen in TV.",
+     "link": 0,
+     "supports": "Who writes and creates TV, under “For writers and creators.”"
+    },
+    {
+     "tag": "Report",
+     "who": "Geena Davis Institute",
+     "title": "See Jane Film 2024.",
+     "line": "Numbers and recommendations.",
+     "link": 1,
+     "supports": "How often women lead films, for wider context."
+    },
+    {
+     "tag": "Paper",
+     "who": "Uhlmann & Cohen (2005)",
+     "title": "Constructed Criteria.",
+     "line": "Set the rules first.",
+     "link": 2,
+     "supports": "The “decide first” label on the clapperboard checklist: set your criteria before you judge."
+    },
+    {
+     "tag": "Guide",
+     "who": "Backstage",
+     "title": "What is the Bechdel test?",
+     "line": "Bechdel, Mako Mori, Sexy Lamp.",
+     "link": 3,
+     "supports": "The script checks on the clapperboard."
+    },
+    {
+     "tag": "Guide",
+     "who": "Arts Journal",
+     "title": "on the Sphinx test.",
+     "plainTitle": true,
+     "line": "Four questions for writers.",
+     "link": 4,
+     "supports": "The Sphinx test on the clapperboard."
+    }
+   ]
+  },
+  {
+   "key": "go_deeper",
+   "title": "Go deeper",
+   "items": [
+    {
+     "tag": "Book",
+     "who": "Hagelin & Silverman (2022)",
+     "title": "The New Female Antihero.",
+     "link": 0,
+     "supports": "Background on female antiheroes on screen."
+    },
+    {
+     "tag": "Review",
+     "who": "Ward & Grower (2020)",
+     "title": "Media and gender stereotypes.",
+     "link": 1,
+     "supports": "Background on media and gender attitudes."
+    },
+    {
+     "tag": "Tool",
+     "who": "Project Implicit",
+     "title": "try an Implicit Association Test.",
+     "plainTitle": true,
+     "link": 2,
+     "note": "commercial reuse of its materials needs written permission",
+     "supports": "Background on the word-pairing task in the test."
+    },
+    {
+     "tag": "Data",
+     "who": "Center for the Study of Women in Television and Film",
+     "title": "all reports.",
+     "plainTitle": true,
+     "link": 3,
+     "supports": "Where the industry numbers come from."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+.DS_Store
+# source PDFs, planning notes and unused posters: kept on my computer only
+pdfs/
+docs/*.pdf
+PLAN.md
+assets/images/posters/

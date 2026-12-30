@@ -1,0 +1,64 @@
+/* About page */
+.about-page { max-width: 980px; }
+.about-hero { padding: 8px 0 36px; border-bottom: 1px solid var(--line); }
+.about-lede { font-family: var(--font-head); font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.45; letter-spacing: -.01em; color: var(--ink); max-width: 30em; margin: 18px 0 0; }
+.kicker { font-size: .78rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent-strong); margin: 0 0 8px; }
+.about-page h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); letter-spacing: -.02em; margin: 0 0 16px; }
+.about-page h3 { font-size: 1.2rem; margin: 0 0 8px; }
+.about-page p { line-height: 1.65; }
+.about-page a:not(.pill):not(.about-feature) { color: var(--accent-strong); }
+
+.about-syndrome {
+  margin: 40px 0 0; padding: 32px 36px; border-radius: var(--radius-card);
+  background: var(--night, #0b0d0c); color: #e9efe9; position: relative; overflow: hidden;
+}
+.about-syndrome::before { content: "“"; position: absolute; right: 24px; top: -30px; font-family: var(--font-head); font-size: 14rem; line-height: 1; color: rgba(127,207,156,.14); }
+.about-syndrome .kicker { color: #7fcf9c; }
+.about-syndrome h2 { color: #fff; }
+.about-syndrome p { color: rgba(233,239,233,.88); max-width: 46em; position: relative; }
+.about-syndrome a { color: #9fe0b6 !important; }
+
+.about-block { padding: 56px 0 0; }
+.about-block > p { max-width: 44em; color: var(--ink-2); }
+.about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px 0 14px; }
+.about-stat { margin: 0; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius-small); background: #fff; }
+.about-num { font-family: var(--font-head); font-size: clamp(2.2rem, 4.4vw, 3.2rem); line-height: 1; letter-spacing: -.03em; color: var(--accent-strong); margin: 0 0 12px; }
+.about-stat figcaption { color: var(--ink-2); line-height: 1.55; }
+.about-stat cite { display: block; margin-top: 10px; font-style: normal; font-size: .85rem; color: var(--ink-3); }
+.about-note { font-size: .92rem; color: var(--ink-3) !important; }
+
+.about-causes { list-style: none; padding: 0; margin: 8px 0 0; counter-reset: cause; display: grid; gap: 16px; }
+.about-causes li { counter-increment: cause; position: relative; padding: 24px 24px 24px 84px; border: 1px solid var(--line); border-radius: var(--radius-small); background: #fff; }
+.about-causes li::before {
+  content: counter(cause); position: absolute; left: 24px; top: 22px; width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center; font-family: var(--font-head); font-size: 1.3rem; background: var(--accent-soft); color: var(--accent-strong);
+}
+.about-causes p { margin: 0; color: var(--ink-2); }
+.about-industry { margin-top: 16px; padding: 22px 24px; border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 0 var(--radius-small) var(--radius-small) 0; }
+.about-industry p { margin: 0; color: var(--ink); }
+
+.about-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 8px; }
+.about-feature {
+  display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: var(--radius-small); border: 1px solid var(--line);
+  background: #fff; color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s;
+}
+.about-feature strong { font-family: var(--font-head); font-size: 1.3rem; font-weight: 500; }
+.about-feature span:last-child { color: var(--ink-2); line-height: 1.55; font-size: .97rem; }
+.about-feature-label { font-size: .75rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent-strong); }
+.about-feature:hover, .about-feature:focus-visible { border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,.07); outline: none; }
+
+.about-limits-card { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 56px 0 0; border: 1px solid var(--line); border-radius: var(--radius-small); overflow: hidden; }
+.about-limits-card > div { padding: 22px 24px; }
+.about-limits-card > div + div { border-left: 1px solid var(--line); background: #f6f7f6; }
+.about-limits-card p { margin: 0; color: var(--ink-2); }
+.about-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 36px 0 18px; }
+.byline { font-size: .9rem; color: var(--ink-3); }
+
+@media (max-width: 760px) {
+  .about-stats, .about-features, .about-limits-card { grid-template-columns: 1fr; }
+  .about-limits-card > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .about-syndrome { padding: 26px 22px; }
+  .about-causes li { padding: 74px 20px 20px; }
+  .about-causes li::before { left: 20px; top: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .about-feature { transition: none; } .about-feature:hover { transform: none; } }

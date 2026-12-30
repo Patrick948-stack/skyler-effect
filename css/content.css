@@ -1,0 +1,44 @@
+/* Solution and More: plain reading pages in the same card frame. */
+
+.eyebrow-dark {
+  font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent-strong); margin: 16px 0 0;
+}
+.sub-title { font-size: 1.5rem; margin-top: 44px; }
+
+/* ---------- More: three short lists ---------- */
+.link-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.link-list li {
+  display: grid; grid-template-columns: 76px 1fr; gap: 2px 14px; align-items: baseline;
+  padding: 16px 0; border-bottom: 1px solid var(--line);
+}
+.tag {
+  grid-row: span 3; justify-self: start;
+  font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--accent-strong); background: var(--accent-soft);
+  border-radius: 999px; padding: 3px 10px;
+}
+.item-title { margin: 0; color: var(--ink); }
+.item-line { margin: 0; color: var(--ink-2); font-size: .95rem; }
+.item-link { font-size: .9rem; }
+.item-link a { font-weight: 600; color: var(--accent-strong); }
+.item-link a:hover { color: var(--ink); }
+.item-note { color: var(--ink-3); }
+@media (max-width: 520px) {
+  .link-list li { grid-template-columns: 1fr; }
+  .tag { grid-row: auto; margin-bottom: 4px; }
+}
+
+/* ---------- motion: on hover the row's rule draws across in green ---------- */
+.link-list li { position: relative; }
+.link-list li::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--accent);
+  transform: scaleX(0); transform-origin: 0 50%; pointer-events: none;
+  transition: transform var(--dur-ui, 300ms) var(--ease-out, ease-out);
+}
+.link-list li:focus-within::after { transform: scaleX(1); }
+@media (hover: hover) { .link-list li:hover::after { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .link-list li::after { transition: none; } }
+.item-title-link { color: var(--accent-strong); font-weight: 600; }
+.item-title-link:hover { color: var(--ink); }
+#more .lede a { color: var(--accent-strong); }

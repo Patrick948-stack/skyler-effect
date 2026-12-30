@@ -1,0 +1,160 @@
+{
+ "_note": "Statistics, tests and links for the Solution and More pages only. The Issue wall comes from the PDFs in pdfs/ (page 1 of each PDF ignored); do not use any show captions from this file.",
+ "title": "Judged by Different Standards",
+ "statistics": [
+  {
+   "stat": "92 departments; 46 got a 2.5-hour habit-breaking workshop, 46 did not; significantly greater change in the workshop group",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310758",
+   "caveat": "One preregistered analysis in a follow-up just missed significance (p < 0.07): https://pmc.ncbi.nlm.nih.gov/articles/PMC5729935"
+  },
+  {
+   "stat": "Race-bias study: only the training group showed a significant drop in implicit bias at week 4; it lasted through week 8",
+   "url": "https://www.apa.org/monitor/2011/10/biased-brain",
+   "caveat": "Race, not gender; label it"
+  },
+  {
+   "stat": "Five experiments: perspective taking reduced automatic expressions of racial bias",
+   "url": "https://business.columbia.edu/faculty/research/perspective-taking-combats-automatic-expressions-racial-bias",
+   "caveat": "Race studies; label it"
+  },
+  {
+   "stat": "Two years later, trained participants were more likely to object online to an essay endorsing racial stereotyping",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5720145",
+   "caveat": "Race study; small subsample"
+  },
+  {
+   "stat": "IAT score 0.35 (control) vs 0.17 (counter-stereotypical clips)",
+   "url": "https://ecommons.cornell.edu/entities/publication/dcc7c3ac-9fcb-48ba-8b9d-6fd6b07d7573",
+   "caveat": "Small student thesis; say so"
+  },
+  {
+   "stat": "TV viewing and gender role attitudes: effect size .102, 69 samples, N = 57,542",
+   "url": "https://informahealthcare.com/doi/full/10.1080/03637751.2021.2018475",
+   "caveat": "Small effect; say 'small but real'"
+  },
+  {
+   "stat": "Committing to criteria before seeing the applicant's gender eliminated hiring discrimination",
+   "url": "https://faculty.upenn.edu/?p=349964"
+  },
+  {
+   "stat": "Honest limits: 492 studies; implicit measures can change but effects often weak (|d| < .30), rarely tested over time or shown to change behavior",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687518/",
+   "caveat": "Show this card on the Solution page"
+  },
+  {
+   "stat": "35.3% of leads in 2024 films studied were female",
+   "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/12/GDI-December-2024_TOOLKIT_GDI-Film-Study-2024_Women-Take-the-Lead-in-20-50M-Film-Budgets.pdf"
+  },
+  {
+   "stat": "82% of 2025 top films had more male than female speaking characters",
+   "url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/02/2025-Its-a-Mans-World-Report.pdf"
+  },
+  {
+   "stat": "36% of streaming creators were women in 2024-25 (record), up from 27%",
+   "url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/09/2024-25-Boxed-In-Report.pdf"
+  },
+  {
+   "stat": "Shows with at least one woman creator: 62% women writers (2024-25)",
+   "url": "https://www.redsharknews.com/women-behind-camera-dei-rollback-film-industry-2026",
+   "caveat": "Secondary source citing Boxed In; try to confirm in the 2024-25 report"
+  },
+  {
+   "stat": "Shows with only male creators: 17% women writers (2023-24)",
+   "url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2024/08/2023-24-Boxed-In-Report.pdf",
+   "caveat": "Different year from the 62%; label both years"
+  }
+ ],
+ "tests": [
+  {
+   "name": "Bechdel-Wallace",
+   "url": "https://www.backstage.com/magazine/article/what-is-the-bechdel-test-75534/"
+  },
+  {
+   "name": "Mako Mori",
+   "url": "https://en.wikipedia.org/wiki/Mako_Mori_test"
+  },
+  {
+   "name": "Sphinx (British theatre company Sphinx)",
+   "url": "https://www.artsjournal.org/?p=80420"
+  }
+ ],
+ "scholarship": [
+  {
+   "title": "Vosen Callens (2019), AMC's Infamous Criminal Partnerships",
+   "url": "https://digitalcommons.unl.edu/dialogue/vol6/iss2/7/"
+  },
+  {
+   "title": "Hagelin & Silverman (2022), The New Female Antihero",
+   "url": "https://press.uchicago.edu/ucp/books/book/chicago/N/bo125522299.html"
+  },
+  {
+   "title": "Project Implicit resources",
+   "url": "https://www.projectimplicit.net/resources/",
+   "note": "Commercial reuse needs written permission: https://implicit.harvard.edu/implicit/copyright.html"
+  }
+ ],
+ "more": {
+  "for_you": [
+   [
+    "Carnes 2015",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310758"
+   ],
+   [
+    "Devine 2012",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603687"
+   ],
+   [
+    "Todd 2011",
+    "https://business.columbia.edu/faculty/research/perspective-taking-combats-automatic-expressions-racial-bias"
+   ],
+   [
+    "Gunn 2013 (Rolling Stone summary)",
+    "https://www.rollingstone.com/music/music-news/breaking-bad-actress-anna-gunn-writes-op-ed-confronting-skyler-hate-63684/"
+   ],
+   [
+    "Forscher 2019",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687518/"
+   ]
+  ],
+  "for_industry": [
+   [
+    "Boxed In 2024-25",
+    "https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/09/2024-25-Boxed-In-Report.pdf"
+   ],
+   [
+    "GDI See Jane Film 2024",
+    "https://geenadavisinstitute.org/wp-content/uploads/2024/12/GDI-December-2024_TOOLKIT_GDI-Film-Study-2024_Women-Take-the-Lead-in-20-50M-Film-Budgets.pdf"
+   ],
+   [
+    "Uhlmann & Cohen 2005",
+    "https://faculty.upenn.edu/?p=349964"
+   ],
+   [
+    "Backstage: Bechdel and other tests",
+    "https://www.backstage.com/magazine/article/what-is-the-bechdel-test-75534/"
+   ],
+   [
+    "Arts Journal: Sphinx test",
+    "https://www.artsjournal.org/?p=80420"
+   ]
+  ],
+  "go_deeper": [
+   [
+    "Hagelin & Silverman, The New Female Antihero (book)",
+    "https://press.uchicago.edu/ucp/books/book/chicago/N/bo125522299.html"
+   ],
+   [
+    "Ward & Grower 2020",
+    "https://annualreviews.org/content/journals/10.1146/annurev-devpsych-051120-010630"
+   ],
+   [
+    "Project Implicit",
+    "https://www.projectimplicit.net/resources/"
+   ],
+   [
+    "Women in TV and Film reports",
+    "https://womenintvfilm.sdsu.edu/research"
+   ]
+  ]
+ }
+}

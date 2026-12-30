@@ -1,0 +1,170 @@
+/* ==========================================================
+   Base: colours, type, the floating card frame, menu, buttons.
+   Every page loads this file.
+   ========================================================== */
+
+:root {
+  /* One accent colour, from the green element tiles in the Breaking Bad art. */
+  --accent: #2f7a4a;
+  --accent-strong: #235c38;
+  --accent-soft: #e3efe7;
+
+  --ink: #111312;
+  --ink-2: #3d413f;
+  --ink-3: #6b706d;
+  --line: #e2e5e3;
+  --page: #e8ebe9;      /* the soft background behind the card */
+  --card: #ffffff;
+  --night: #0c0d0d;     /* dark hero / gallery */
+
+  --radius-card: 28px;
+  --radius-small: 16px;
+  --gutter: clamp(16px, 4vw, 40px);
+
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Fraunces", Georgia, "Times New Roman", serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { margin: 0; }
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  padding: clamp(8px, 1.6vw, 18px);
+  min-height: 100vh;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--accent-strong); }
+
+h1, h2, h3 { font-family: var(--font-head); font-weight: 500; line-height: 1.1; margin: 0 0 .5em; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* ---------- The floating card that holds every page ---------- */
+.frame {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  min-height: calc(100vh - 2 * clamp(8px, 1.6vw, 18px));
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 40px rgba(0,0,0,.06);
+}
+
+/* ---------- Header + menu ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px var(--gutter);
+  position: relative;
+  z-index: 20;
+}
+
+/* On pages with a dark hero the header sits on top of the image. */
+.site-header.on-dark { position: absolute; top: 0; left: 0; right: 0; color: #fff; }
+
+.logo {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: inherit;
+  text-decoration: none;
+  letter-spacing: -.01em;
+  display: flex; align-items: center; gap: 10px;
+}
+.logo-mark {
+  display: inline-grid; place-items: center;
+  width: 32px; height: 32px; border-radius: 6px;
+  background: var(--accent); color: #fff;
+  font-family: var(--font-body); font-size: .85rem; font-weight: 700;
+}
+
+.nav { display: flex; align-items: center; gap: 6px; }
+.nav-links { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.nav-links a {
+  display: block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: inherit;
+  text-decoration: none;
+  font-size: .95rem;
+}
+.nav-links a:hover { background: rgba(127,127,127,.15); }
+.nav-links a[aria-current="page"] { font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
+
+.nav-toggle {
+  display: none;
+  background: none; border: 1px solid currentColor; color: inherit;
+  border-radius: 999px; padding: 8px 16px; font: inherit; font-size: .9rem; cursor: pointer;
+}
+
+@media (max-width: 820px) {
+  .nav-toggle { display: inline-block; }
+  .nav .pill-header { display: none; }
+  .nav-links {
+    display: none;
+    position: absolute; top: 64px; right: var(--gutter);
+    flex-direction: column; min-width: 200px;
+    background: var(--card); color: var(--ink);
+    border-radius: var(--radius-small); padding: 8px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.18);
+  }
+  .nav.open .nav-links { display: flex; }
+}
+
+/* ---------- Pill buttons ---------- */
+.pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font: inherit; font-weight: 600; font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, color .15s, transform .15s;
+  min-height: 48px;
+}
+.pill:active { transform: scale(.98); }
+.pill-filled { background: var(--accent); color: #fff; }
+.pill-filled:hover { background: var(--accent-strong); }
+.pill-outline { background: transparent; color: inherit; border-color: currentColor; }
+.pill-outline:hover { background: rgba(127,127,127,.15); }
+.pill-header { padding: 8px 18px; min-height: 0; font-size: .92rem; }
+.pill[disabled] { opacity: .45; cursor: not-allowed; }
+
+/* ---------- Plain content pages (Solution, More) ---------- */
+.content { padding: 24px var(--gutter) 64px; max-width: 1040px; width: 100%; margin: 0 auto; }
+.page-title { font-size: clamp(2.2rem, 6vw, 4rem); letter-spacing: -.02em; margin-top: 12px; }
+.lede { color: var(--ink-2); font-size: 1.15rem; max-width: 640px; margin: 0 0 32px; }
+.section-title { font-size: clamp(1.6rem, 3.6vw, 2.4rem); margin-top: 56px; }
+
+.site-footer {
+  margin-top: auto;
+  padding: 20px var(--gutter);
+  font-size: .85rem;
+  color: var(--ink-3);
+  border-top: 1px solid var(--line);
+}
+.site-footer p { margin: .25em 0; }
+.site-footer a { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+.footer-credit { margin-top: .9em !important; color: var(--ink-3); }

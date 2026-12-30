@@ -1,0 +1,223 @@
+{
+ "_note": "Solution page copy, from PLAN.md. Links are not written here: `stat` and `test` are positions in data/sources.json (statistics / tests), filled in by tools/build-data.py. `visual` picks a small drawing in js/solution.js.",
+ "you": {
+  "eyebrow": "For the audience",
+  "title": "Break the habit",
+  "loop": [
+   {
+    "title": "Spot red flags",
+    "text": "You're probably judging her unfairly if you'd excuse his act as circumstance but blame hers on who she is. The same goes if what bugs you is that she's cold, not what she did."
+   },
+   {
+    "title": "Compare side by side",
+    "text": "Put a similar male antihero next to her and judge both together. And consider the antihero's perspective."
+   },
+   {
+    "title": "Read her motive",
+    "text": "Check what the story says about why she did it. Then ask if he'd get the same credit."
+   },
+   {
+    "title": "Repeat it",
+    "text": "Do steps 1 to 3 every time, because one-off fixes wear off."
+   }
+  ],
+  "tilesTitle": "Why the recommendation might work",
+  "decideFirst": {
+   "label": "Decide first",
+   "text": "Hiring discrimination against women disappeared when people set their criteria <em>before</em> seeing the applicant's gender.",
+   "sources": [
+    {
+     "label": "Uhlmann & Cohen 2005",
+     "stat": 6
+    }
+   ]
+  },
+  "summary": "For movies and TV shows audience",
+  "summaryLine": "How the average audience can challenge their gendered double standards against morally complex female characters",
+  "why": "It’s based on two studies. In a hiring experiment by Iris Bohnet and colleagues, people who judged candidates one at a time often picked a lower-scoring man, but when they compared candidates side by side, they picked the better performer. In a study of racial bias by Calvin Lai and colleagues, nine quick fixes all reduced bias at first, yet none still worked hours to days later. That’s why the steps ask you to compare side by side, and to treat bias as a habit you keep breaking over time.",
+  "whyNote": "These studies focused on bias in hiring and racial bias, not television. But our working assumption is that these findings are relevant in other areas where gender bias is a problem.",
+  "evidence": [
+   {
+    "kind": "joint",
+    "caption": "Alone, worse male candidates chosen over females",
+    "meaning": "In this gender-bias in hiring study, people stopped picking the lower-scoring man when comparing candidates side by side.",
+    "sources": [
+     {
+      "label": "Bohnet et al., Management Science, 2016",
+      "url": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-9b8b-6bd4-e053-0100007fdf3b/content"
+     }
+    ]
+   },
+   {
+    "kind": "fade",
+    "caption": "Bias shifts faded within days",
+    "meaning": "In this racial bias study, all nine fixes worked at first, and none worked after hours to days, suggesting the importance of long-term intervention.",
+    "sources": [
+     {
+      "label": "Lai et al., Journal of Experimental Psychology: General, 2016",
+      "url": "https://experts.umn.edu/en/publications/reducing-implicit-racial-preferences-ii-intervention-effectivenes/"
+     }
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "eyebrow": "For industry",
+  "title": "Solutions",
+  "actions": [
+   {
+    "icon": "people",
+    "title": "Hire more women",
+    "text": "as writers, showrunners, directors and executives."
+   },
+   {
+    "icon": "arc",
+    "title": "Give female antiheroes their own backstories and arcs,",
+    "text": "not storylines built around men."
+   },
+   {
+    "icon": "respect",
+    "title": "Show other characters respecting her.",
+    "text": ""
+   },
+   {
+    "icon": "spark",
+    "title": "Write more counterstereotypic women.",
+    "text": "",
+    "evidence": {
+     "kind": "methods",
+     "caption": "Counter-stereotypes cut bias",
+     "meaning": "In a contest of 17 ways to reduce racial bias, 8 worked, especially those that showed people counter-stereotypical examples. In five experiments, simply imagining a strong woman weakened gender stereotypes.",
+     "sources": [
+      {
+       "label": "Lai et al. 2014",
+       "url": "https://doi.org/10.1037/a0036260"
+      },
+      {
+       "label": "Blair et al. 2001",
+       "url": "https://doi.org/10.1037/0022-3514.81.5.828"
+      }
+     ]
+    }
+   },
+   {
+    "icon": "stop",
+    "title": "Stop the “make her likable” note.",
+    "text": ""
+   },
+   {
+    "icon": "clipboard",
+    "title": "Review scripts before greenlight",
+    "text": "with the Bechdel-Wallace, Mako Mori and Sphinx tests.",
+    "tests": true,
+    "evidence": {
+     "kind": "pair",
+     "caption": "Passing the Bechdel test doesn’t hurt profit",
+     "bars": [
+      {
+       "label": "Passed",
+       "value": 2.68,
+       "text": "$2.68",
+       "hi": true
+      },
+      {
+       "label": "Failed",
+       "value": 2.45,
+       "text": "$2.45"
+      }
+     ],
+     "max": 3,
+     "key": "Median gross for every $1 spent, films from 1990 to 2013",
+     "meaning": "Films that passed the Bechdel test earned a median $2.68 for every dollar spent, against $2.45 for films that failed.",
+     "sources": [
+      {
+       "label": "Hickey, FiveThirtyEight, 2014",
+       "url": "https://fivethirtyeight.com/features/the-dollar-and-cents-case-against-hollywoods-exclusion-of-women/"
+      }
+     ]
+    }
+   },
+   {
+    "icon": "train",
+    "title": "Train executives and development staff",
+    "text": "to notice gender bias.",
+    "evidence": {
+     "kind": "dumbbell",
+     "caption": "Trained departments hired more women",
+     "meaning": "After a 2.5-hour workshop on breaking the gender-bias habit, departments hired about 18 percentage points more women, while control departments stayed flat at 32%. The result was marginally significant (p < .07).",
+     "sources": [
+      {
+       "label": "Devine et al. 2017",
+       "url": "https://doi.org/10.1016/j.jesp.2017.07.002"
+      }
+     ]
+    }
+   },
+   {
+    "icon": "chart",
+    "title": "Track and publish inclusion scores.",
+    "text": "",
+    "evidence": {
+     "kind": "rank",
+     "caption": "Inclusive films score highest with critics",
+     "meaning": "On USC Annenberg’s Inclusion List, films from women directors and women of color directors earned the highest average Metacritic scores.",
+     "sources": [
+      {
+       "label": "Women’s Media Center, 2023",
+       "url": "https://womensmediacenter.com/news-features/new-research-cites-most-inclusive-films-studios-and-producers"
+      }
+     ]
+    }
+   },
+   {
+    "icon": "go",
+    "title": "Greenlight more complex female-led projects.",
+    "text": "",
+    "evidence": {
+     "kind": "pair",
+     "caption": "Big-budget films that pass earn more",
+     "bars": [
+      {
+       "label": "Passed",
+       "value": 618,
+       "text": "$618M",
+       "hi": true
+      },
+      {
+       "label": "Failed",
+       "value": 413,
+       "text": "$413M"
+      }
+     ],
+     "max": 700,
+     "key": "Average worldwide gross, films costing over $100 million",
+     "meaning": "Among films that cost over $100 million, those passing the Bechdel test grossed $618 million on average, against $413 million for those that failed.",
+     "sources": [
+      {
+       "label": "KRGV, reporting CAA and shift7",
+       "url": "https://www.cbsnews.com/texas/news/study-finds-female-led-films-outperform-male-ones/"
+      }
+     ]
+    }
+   }
+  ],
+  "tests": [
+   {
+    "name": "Bechdel-Wallace",
+    "text": "Two women talk about something other than a man.",
+    "test": 0
+   },
+   {
+    "name": "Mako Mori",
+    "text": "A woman has her own arc, not just a man's support.",
+    "test": 1
+   },
+   {
+    "name": "Sphinx",
+    "text": "Women are central, drive the plot and avoid stereotype.",
+    "test": 2
+   }
+  ],
+  "summary": "For writers and creators"
+ }
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Issue · The Skyler Effect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/motion.css">
+  <script src="../js/motion.js"></script>
+  <link rel="stylesheet" href="../css/issue.css?v=1797210191">
+  <link rel="stylesheet" href="../css/cases.css?v=1797210191">
+  <link rel="stylesheet" href="../css/issue-intro.css?v=1797210191">
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("ii-anim");</script>
+</head>
+<body>
+  <div class="frame gallery">
+    <header class="site-header">
+      <a class="logo" href="../index.html"><span class="logo-mark" aria-hidden="true">Sk</span>The Skyler Effect</a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="test.html">Test</a></li>
+          <li><a href="issue.html" aria-current="page">Issue</a></li>
+          <li><a href="solution.html">Solution</a></li>
+          <li><a href="more.html">More</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="issue">
+
+      <!-- Intro: typed title, the issue in two sentences, five poster pairs (assets/issue, from TV-Antiheroes-Posters-6.pdf). js/issue-intro.js animates it. -->
+      <section class="ii" aria-labelledby="ii-title">
+        <div class="ii-sheen" aria-hidden="true"></div>
+        <div class="ii-inner">
+          <div class="ii-text">
+          <h1 id="ii-title" class="ii-title" aria-label="Who gets the benefit of the doubt?"><span class="ii-words" aria-hidden="true"><span class="w">Who</span> <span class="w">gets</span> <span class="w">the</span> <span class="w">benefit</span> <span class="w">of</span> <span class="w">the</span> <span class="w">doubt?</span><span class="ii-caret"></span></span></h1>
+          <p class="ii-lede">Viewers often look for the reasons behind a male antihero’s crimes, yet judge a female antihero for breaking the rules of how a woman should behave. Research finds that women who seem to lack warmth are penalized for it (Heilman and Okimoto, 2007), and on TV, the partner who challenges the antihero instead of nurturing him is the one audiences reject (Vosen Callens, 2019).</p>
+          </div>
+          <div class="deck" aria-roledescription="carousel" aria-label="Six male and female antihero pairs">
+            <ul class="deck-cards">
+              <li class="deck-card" data-pos="0"><img src="../assets/issue/poster-01-breaking-bad.webp" alt="Breaking Bad: Walter White and Skyler White" width="1200" height="800" decoding="async"></li>
+              <li class="deck-card" data-pos="1"><img src="../assets/issue/poster-02-ozark.webp" alt="Ozark: Marty Byrde and Wendy Byrde" width="1200" height="800" decoding="async"></li>
+              <li class="deck-card" data-pos="2"><img src="../assets/issue/poster-03-better-call-saul.webp" alt="Better Call Saul: Jimmy McGill and Kim Wexler" width="1200" height="800" decoding="async"></li>
+              <li class="deck-card" data-pos="back"><img src="../assets/issue/poster-04-succession.webp" alt="Succession: Kendall Roy and Shiv Roy" width="1200" height="800" decoding="async"></li>
+              <li class="deck-card" data-pos="back"><img src="../assets/issue/poster-05-the-americans.webp" alt="The Americans: Philip Jennings and Elizabeth Jennings" width="1200" height="800" decoding="async"></li>
+              <li class="deck-card" data-pos="back"><img src="../assets/issue/poster-06-house-of-cards.webp" alt="House of Cards: Frank Underwood and Claire Underwood" width="1200" height="800" decoding="async"></li>
+            </ul>
+            <div class="deck-dots" role="group" aria-label="Choose a pair">
+              <button type="button" class="deck-dot" aria-label="Show Breaking Bad" aria-current="true"></button>
+              <button type="button" class="deck-dot" aria-label="Show Ozark"></button>
+              <button type="button" class="deck-dot" aria-label="Show Better Call Saul"></button>
+              <button type="button" class="deck-dot" aria-label="Show Succession"></button>
+              <button type="button" class="deck-dot" aria-label="Show The Americans"></button>
+              <button type="button" class="deck-dot" aria-label="Show House of Cards"></button>
+            </div>
+          </div>
+        </div>
+        <a class="ii-arrow" href="#industry" aria-label="Scroll down to behind the camera"><span class="ii-arrow-ring" aria-hidden="true"></span><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg></a>
+      </section>
+      <!-- While this empty strip scrolls by, the intro stays pinned and the deck turns one card per step. -->
+      <div class="ii-run" aria-hidden="true"></div>
+
+      <!-- Behind the camera: who makes the stories. Slides up over the intro; the playground slides up over it. Charts draw in on view (js/industry.js). -->
+      <section class="ind" id="industry" aria-labelledby="ind-title">
+        <div class="ii-sheen" aria-hidden="true"></div>
+        <div class="ind-inner">
+          <header class="ind-head">
+            <p class="ind-kicker rise">Behind the camera</p>
+            <h2 id="ind-title" class="pg-title rise">Who gets to tell the story?</h2>
+            <p class="pg-line rise">Few women write, direct or create the stories we watch, and their share has barely moved in more than 25 years.</p>
+          </header>
+          <div class="ind-grid">
+          <article class="ind-card wide">
+            <h3 class="ind-title">Still mostly men: up just 6 points in 26 years</h3>
+            <p class="ind-num" data-count="">17% → 23%</p>
+            <p class="ind-label">of key behind-the-scenes roles on the 250 top films were held by women, 1998 to 2024. Directors: 9% to 16%.</p>
+            <svg class="ch ch-line" viewBox="0 0 340 180" role="img" aria-label="Women's share of key roles: 17% in 1998, 21% in 2019, 23% in 2024. Of directors: 9%, 13%, 16%.">
+  <g class="ch-grid"><line x1="40" x2="300" y1="150.0" y2="150.0"/><line x1="40" x2="300" y1="103.3" y2="103.3"/><line x1="40" x2="300" y1="56.7" y2="56.7"/><line x1="40" x2="300" y1="10.0" y2="10.0"/></g>
+  <path class="ln ln-a" pathLength="1" d="M40.0 70.7 L250.0 52.0 L300.0 42.7"/><path class="ln ln-b" pathLength="1" d="M40.0 108.0 L250.0 89.3 L300.0 75.3"/>
+  <circle class="pt pt-a" cx="40.0" cy="70.7" r="4"/><circle class="pt pt-a" cx="250.0" cy="52.0" r="4"/><circle class="pt pt-a" cx="300.0" cy="42.7" r="4"/><circle class="pt pt-b" cx="40.0" cy="108.0" r="4"/><circle class="pt pt-b" cx="250.0" cy="89.3" r="4"/><circle class="pt pt-b" cx="300.0" cy="75.3" r="4"/>
+  <text class="lab lab-a" x="308.0" y="46.7">23%</text><text class="lab lab-b" x="308.0" y="79.3">16%</text>
+  <text class="lab-s" x="32" y="74.7" text-anchor="end">17%</text><text class="lab-s" x="32" y="112" text-anchor="end">9%</text><text class="lab-s" x="250" y="41" text-anchor="middle">21%</text><text class="lab-s" x="250" y="106" text-anchor="middle">13%</text>
+  <g class="ch-x"><text x="40.0" y="172" text-anchor="middle">1998</text><text x="250.0" y="172" text-anchor="middle">2019</text><text x="300.0" y="172" text-anchor="middle">2024</text></g>
+</svg>
+<p class="ch-key"><span class="k-a"></span>All key roles <span class="k-b"></span>Directors</p>
+            <p class="ind-cite"><a class="ind-src" href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/01/2024-Celluloid-Ceiling-Report.pdf" target="_blank" rel="noopener">Lauzen, <em>The Celluloid Ceiling</em>, 2025</a></p>
+          </article>
+          <article class="ind-card ">
+            <h3 class="ind-title">Men still write most scripts: up 4 points in 16 years</h3>
+            <p class="ind-num" data-count="15.2">15.2%</p>
+            <p class="ind-label">of credited writers on 2023’s top films were women, up from 11.2% in 2007.</p>
+            <div class="ch ch-bars" role="img" aria-label="Women writers: 11.2% in 2007, 15.2% in 2023.">
+  <div class="bar-col"><span class="bar-v">11.2%</span><span class="bar"><i style="--h:28.0%"></i></span><span class="bar-x">2007</span></div>
+  <div class="bar-col now"><span class="bar-v">15.2%</span><span class="bar"><i style="--h:38.0%"></i></span><span class="bar-x">2023</span></div>
+</div>
+            <p class="ind-cite"><a class="ind-src" href="https://www.euronews.com/culture/2024/08/07/hollywood-is-not-progressive-at-all-male-characters-still-more-than-double-female-ones" target="_blank" rel="noopener">USC Annenberg, via Euronews, 2024</a></p>
+          </article>
+          <article class="ind-card ">
+            <h3 class="ind-title">A record high, yet still only a third</h3>
+            <p class="ind-num" data-count="36">36%</p>
+            <p class="ind-label">of streaming series creators were women in 2024–25, a record, up from 27%.</p>
+            <div class="ch ch-bars" role="img" aria-label="Women creators of streaming series: 27% before, 36% in 2024–25.">
+  <div class="bar-col"><span class="bar-v">27%</span><span class="bar"><i style="--h:54.0%"></i></span><span class="bar-x">Before</span></div>
+  <div class="bar-col now"><span class="bar-v">36%</span><span class="bar"><i style="--h:72.0%"></i></span><span class="bar-x">2024–25</span></div>
+</div>
+            <p class="ind-cite"><a class="ind-src" href="https://womenintvfilm.sdsu.edu/wp-content/uploads/2025/09/2024-25-Boxed-In-Report.pdf" target="_blank" rel="noopener">Lauzen, <em>Boxed In</em>, 2025</a></p>
+          </article>
+          </div>
+          <header class="ind-subhead">
+            <p class="ind-kicker">In their own words</p>
+            <h3 class="ind-sub">Voices from film, TV and criticism</h3>
+          </header>
+          <!-- One quote at a time: the stage stays pinned while this block scrolls by (js/industry.js). -->
+          <div class="qs" style="--n:7">
+            <div class="qs-stage">
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <blockquote><p>There’s a well-known habit in this business of fearing ‘unlikable female characters.’ And it’s the first note studios will give on a script. ‘She’s not likable enough. Make her likable.’</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">OW</span><img src="../assets/people/olivia-wilde.jpg" alt="Olivia Wilde" loading="lazy" onerror="this.remove()"></div><div class="q-who"><strong>Olivia Wilde</strong>, actress and director<span>Variety’s Actors on Actors, with Sebastian Stan · <a href="https://au.variety.com/2026/film/features/olivia-wilde-sebastian-stan-the-invite-fjord-directing-43587/" target="_blank" rel="noopener">Variety, 2026</a></span></div></figcaption>
+            </figure>
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <blockquote><p>As a female, you don’t always get to play very three-dimensional, complicated characters. Either women are really mean and terrible or they’re really nice, sweet and lovely.</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">JH</span><img src="../assets/people/jennifer-holland.jpg" alt="Jennifer Holland" loading="lazy" onerror="this.remove()"></div><div class="q-who"><strong>Jennifer Holland</strong>, actress, <em>Peacemaker</em><span><em>Peacemaker: The Official Podcast</em> · <a href="https://www.gamesradar.com/entertainment/dc-tv-shows/peacemaker-rejects-the-perfect-female-badass-trope-because-james-gunn-says-allowing-flaws-in-those-characters-is-the-coolest-thing-you-could-do/" target="_blank" rel="noopener">GamesRadar+, 2025</a></span></div></figcaption>
+            </figure>
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <blockquote><p>We are supposed to like our difficult female characters in spite of their ‘terrible’ qualities, but we love male characters because of them.</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">NB</span></div><div class="q-who"><strong>Nicole Braun</strong>, student opinion editor<span>“Every Woman Shouldn’t Have To Be An Anti-Hero” · <a href="https://thefordhamram.com/culture/every-woman-shouldnt-have-to-be-an-anti-hero/" target="_blank" rel="noopener">The Fordham Ram</a></span></div></figcaption>
+            </figure>
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <blockquote><p>Coppola spoke about how Apple TV Plus killed the show before it aired. ‘They didn’t get the character of Undine,’ she said. ‘She’s so “unlikable.” But so is Tony Soprano!’</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">MM</span></div><div class="q-who"><strong>Michael Malone</strong>, <em>Broadcasting+Cable</em><span>“Killer Queens: Why Women Antiheroes Are Winning Viewers Over” · <a href="https://www.nexttv.com/features/killer-queens-why-women-antiheroes-are-winning-viewers-over" target="_blank" rel="noopener">Next TV, 2024</a></span></div></figcaption>
+            </figure>
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <blockquote><p>There’s just very few examples of women being morally ambiguous or duplicitous or these classic symptoms of an anti-hero character. But more and more it’s part of our pop culture, every TV show has a character like that. Why have women been relegated to playing certain roles on screen? Why are there not more of these kinds of characters?</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">CC</span><img src="../assets/people/christina-choe.jpg" alt="Christina Choe" loading="lazy" onerror="this.remove()"></div><div class="q-who"><strong>Christina Choe</strong>, writer and director, <em>Nancy</em><span>Interview with Micah Van Hove · <a href="https://nofilmschool.com/2015/06/christina-choe-attempts-bring-female-anti-heroes-movies-nancy" target="_blank" rel="noopener">No Film School, 2015</a></span></div></figcaption>
+            </figure>
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <blockquote><p>In <em>The White King</em>, the female characters are impressive as much as they are flawed. It is just as important to create female antiheroes.</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">AH</span><img src="../assets/people/alex-helfrecht.jpg" alt="Alex Helfrecht" loading="lazy" onerror="this.remove()"></div><div class="q-who"><strong>Alex Helfrecht</strong>, co-director, <em>The White King</em><span>Sarah Bradbury, <em>The Independent</em> · <a href="https://www.thestatesman.com/entertainment/girls-on-film-1485562821.html" target="_blank" rel="noopener">reprinted in The Statesman, 2017</a></span></div></figcaption>
+            </figure>
+            <figure class="ind-quote">
+              <span class="q-mark" aria-hidden="true">“</span>
+              <p class="q-context">She wishes she could stop getting the same note on her female characters: “Could you make her more likeable?”</p>
+              <blockquote><p>People have different lived experiences on this planet, and if we want those stories to be told, we need storytellers with different lived experiences.</p></blockquote>
+              <figcaption><div class="q-face"><span aria-hidden="true">HDL</span><img src="../assets/people/hope-dickson-leach.jpg" alt="Hope Dickson Leach" loading="lazy" onerror="this.remove()"></div><div class="q-who"><strong>Hope Dickson Leach</strong>, director, <em>The Levelling</em><span>Sarah Bradbury, <em>The Independent</em> · <a href="https://www.thestatesman.com/entertainment/girls-on-film-1485562821.html" target="_blank" rel="noopener">reprinted in The Statesman, 2017</a></span></div></figcaption>
+            </figure>
+              <div class="qs-meter" aria-hidden="true"><span class="qs-count"><b>1</b> / 7</span><span class="qs-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- The playground: what the wall is and how to use it. Its text rises in when it scrolls into view. -->
+      <section class="pg" id="playground" aria-labelledby="pg-title">
+        <div class="ii-sheen" aria-hidden="true"></div>
+        <div class="pg-inner">
+          <h2 id="pg-title" class="pg-title rise">The Skyler Effect playground</h2>
+          <p class="pg-line rise">We built this interactive wall to show how rampant this bias is across so many shows.</p>
+          <p class="pg-desc rise">Each page features a male or a female character, sometimes both side by side, along with what critics, polls and fans said about them. Each page’s sources sit at the bottom.</p>
+          <ul class="pg-how rise" aria-label="How to use the wall">
+            <li class="pg-grid"><span class="pg-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><span><strong>Scroll</strong> through the pages.</span></li>
+            <li class="pg-ring"><span class="pg-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3"/></svg></span><span><strong>Scroll</strong> to spin the wall.</span></li>
+            <li><span class="pg-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 10a2 2 0 0 1 4 0v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-3l-2-4a2 2 0 0 1 3-2l2 2"/></svg></span><span><strong>Hover</strong> or tap a page to read it.</span></li>
+            <li><span class="pg-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span><span><strong>Click</strong> it again to zoom in.</span></li>
+            <li><span class="pg-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></span><span><strong>Arrow keys</strong> flip pages. <strong>Esc</strong> closes.</span></li>
+          </ul>
+          <a class="ii-arrow pg-arrow rise" href="#magazine" aria-label="Scroll down to the wall"><span class="ii-arrow-ring" aria-hidden="true"></span><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg></a>
+        </div>
+      </section>
+
+      <section class="magazine" id="magazine" aria-label="The Skyler Effect playground: 23 show pages">
+        <div class="magazine-head">
+          <button type="button" class="pill pill-outline ring-pause" id="ring-pause" aria-pressed="false" hidden>Pause</button>
+        </div>
+
+      <!-- The ring: pages from data/wall.json, seen from the inside. -->
+      <section class="wall" id="wall" aria-label="Show pages" hidden>
+        <div class="wall-stage" id="wall-stage">
+          <div class="ring" id="ring"></div>
+          <div class="wall-fx" aria-hidden="true"><span class="fx-sweep"></span></div>
+        </div>
+      </section>
+
+      <!-- Fallback for reduced motion and small phones: the same pages as a grid. -->
+      <section class="grid" id="grid" aria-label="Show pages" hidden></section>
+
+      <!-- Fallback without JavaScript. Written by tools/build-wall.py; do not edit by hand. -->
+      <noscript>
+        <div class="grid">
+          <!-- WALL:START -->
+          <a class="grid-item" href="../assets/wall/antiheroes-01-breaking-bad-full.webp"><img src="../assets/wall/antiheroes-01-breaking-bad-thumb.webp" alt="Breaking Bad: Walter White admired, Skyler White disliked" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-02-mad-men-full.webp"><img src="../assets/wall/antiheroes-02-mad-men-thumb.webp" alt="Mad Men: Don Draper admired, Betty Draper disliked" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-03-sons-of-anarchy-full.webp"><img src="../assets/wall/antiheroes-03-sons-of-anarchy-thumb.webp" alt="Sons of Anarchy: Jax Teller excused, Tara Knowles disliked" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-04-the-walking-dead-full.webp"><img src="../assets/wall/antiheroes-04-the-walking-dead-thumb.webp" alt="The Walking Dead: Shane Walsh defended, Lori Grimes disliked" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-05-lost-full.webp"><img src="../assets/wall/antiheroes-05-lost-thumb.webp" alt="Lost: James &quot;Sawyer&quot; Ford admired, Kate Austen disliked" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-06-succession-full.webp"><img src="../assets/wall/antiheroes-06-succession-thumb.webp" alt="Succession: Kendall Roy adored, Shiv Roy divided" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-07-house-of-the-dragon-full.webp"><img src="../assets/wall/antiheroes-07-house-of-the-dragon-thumb.webp" alt="House of the Dragon: Daemon Targaryen adored, Alicent Hightower divided" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-08-game-of-thrones-full.webp"><img src="../assets/wall/antiheroes-08-game-of-thrones-thumb.webp" alt="Game of Thrones: Jaime Lannister admired, Daenerys Targaryen divided" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-09-better-call-saul-full.webp"><img src="../assets/wall/antiheroes-09-better-call-saul-thumb.webp" alt="Better Call Saul: Jimmy McGill favorite, Kim Wexler beloved" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-10-girls-full.webp"><img src="../assets/wall/antiheroes-10-girls-thumb.webp" alt="Girls: Hannah Horvath" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-11-orange-is-the-new-black-full.webp"><img src="../assets/wall/antiheroes-11-orange-is-the-new-black-thumb.webp" alt="Orange Is the New Black: Piper Chapman resented" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-12-sex-and-the-city-full.webp"><img src="../assets/wall/antiheroes-12-sex-and-the-city-thumb.webp" alt="Sex and the City: Carrie Bradshaw disliked" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-13-homeland-full.webp"><img src="../assets/wall/antiheroes-13-homeland-thumb.webp" alt="Homeland: Carrie Mathison" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-14-ozark-full.webp"><img src="../assets/wall/antiheroes-14-ozark-thumb.webp" alt="Ozark: Wendy Byrde despised" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-15-big-little-lies-full.webp"><img src="../assets/wall/antiheroes-15-big-little-lies-thumb.webp" alt="Big Little Lies: Renata Klein turned around" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-16-the-sopranos-full.webp"><img src="../assets/wall/antiheroes-16-the-sopranos-thumb.webp" alt="The Sopranos: Tony Soprano loved" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-17-the-shield-full.webp"><img src="../assets/wall/antiheroes-17-the-shield-thumb.webp" alt="The Shield: Vic Mackey rooted for" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-18-the-vampire-diaries-full.webp"><img src="../assets/wall/antiheroes-18-the-vampire-diaries-thumb.webp" alt="The Vampire Diaries: Damon Salvatore adored" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-19-you-full.webp"><img src="../assets/wall/antiheroes-19-you-thumb.webp" alt="You: Joe Goldberg romanticized" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-20-the-wire-full.webp"><img src="../assets/wall/antiheroes-20-the-wire-thumb.webp" alt="The Wire: Omar Little admired" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-21-dexter-full.webp"><img src="../assets/wall/antiheroes-21-dexter-thumb.webp" alt="Dexter: Dexter Morgan divided" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-22-killing-eve-full.webp"><img src="../assets/wall/antiheroes-22-killing-eve-thumb.webp" alt="Killing Eve: Villanelle mourned" loading="lazy"></a>
+          <a class="grid-item" href="../assets/wall/antiheroes-23-fleabag-full.webp"><img src="../assets/wall/antiheroes-23-fleabag-thumb.webp" alt="Fleabag: Fleabag divided" loading="lazy"></a>
+          <!-- WALL:END -->
+        </div>
+      </noscript>
+      </section>
+
+    </main>
+
+    <!-- Enlarged page -->
+    <div class="viewer" id="viewer" hidden>
+      <div class="viewer-backdrop" id="viewer-backdrop"></div>
+      <figure class="viewer-page" id="viewer-page" role="dialog" aria-modal="true">
+        <img id="viewer-img" alt="">
+        <button class="viewer-zoom" id="viewer-zoom" aria-label="Zoom in" aria-pressed="false"><span aria-hidden="true">+</span></button>
+        <button class="viewer-close" id="viewer-close" aria-label="Close">×</button>
+      </figure>
+    </div>
+
+
+    <!-- The wall is the last screen, so scrolling there only spins it. This button carries on to the Solution page (js/to-next.js). -->
+    <a class="wall-next" id="wall-next" href="solution.html"><span class="wn-kicker">Next</span><span class="wn-title">The Solution</span><span class="wn-arrow" aria-hidden="true">→</span></a>
+  </div>
+
+  <script src="../data/site-data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/wall.js?v=1797210191"></script>
+  <script src="../js/issue-intro.js?v=1797210191"></script>
+  <script src="../js/industry.js?v=1797210191"></script>
+  <script src="../js/to-next.js?v=1797210191"></script>
+</body>
+</html>

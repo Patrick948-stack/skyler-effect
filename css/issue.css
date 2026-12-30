@@ -1,0 +1,115 @@
+/* Issue: dark gallery. Show pages float on the far wall of a turning ring. No added text. */
+
+.gallery { background: var(--night); color: #f1f2f1; }
+.gallery .site-header { color: #fff; }
+
+.issue { flex: 1; display: flex; flex-direction: column; padding: 0 var(--gutter) 16px; }
+
+/* ---------- the ring ---------- */
+.wall { position: relative; flex: 1; display: flex; flex-direction: column; min-height: 560px; }
+.wall[hidden] { display: none; }
+.wall-stage {
+  position: relative; flex: 1; min-height: 540px;
+  overflow: hidden;
+  perspective-origin: 50% 48%;
+  background: radial-gradient(ellipse 60% 55% at 50% 48%, rgba(255,255,255,.07), transparent 70%);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+.ring { position: absolute; left: 50%; top: 48%; transform-style: preserve-3d; }
+
+.page {
+  position: absolute; left: 0; top: 0;
+  padding: 0; border: 0; background: #111; cursor: zoom-in;
+  border-radius: 4px; overflow: hidden;
+  backface-visibility: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,.6);
+  will-change: transform;
+}
+.page img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.page:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+/* ---------- grid fallback ---------- */
+.grid {
+  display: grid; gap: 14px; margin-top: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.grid[hidden] { display: none; }
+.grid-item {
+  display: block; padding: 0; border: 0; background: #111; cursor: zoom-in;
+  border-radius: 6px; overflow: hidden; aspect-ratio: 1100 / 830;
+  box-shadow: 0 10px 30px rgba(0,0,0,.5);
+}
+.grid-item img { width: 100%; height: 100%; object-fit: cover; }
+.load-error { color: rgba(255,255,255,.8); }
+
+/* ---------- enlarged page ---------- */
+.viewer { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; }
+.viewer[hidden] { display: none; }
+.viewer-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.82); cursor: zoom-out; }
+.viewer-page {
+  position: relative; margin: 0;
+  border-radius: 6px; overflow: visible;
+  box-shadow: 0 30px 90px rgba(0,0,0,.8);
+}
+.viewer-page img { display: block; width: 100%; height: 100%; border-radius: 6px; background: #111; cursor: zoom-in; user-select: none; -webkit-user-drag: none; }
+.viewer-zoom {
+  position: absolute; top: -14px; right: 34px;
+  width: 40px; height: 40px; border-radius: 999px; border: 0;
+  background: #fff; color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,0,0,.4);
+}
+.viewer-zoom:focus-visible, .viewer-close:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* zoomed: the page fills the screen width; the viewer scrolls; pinch-zoom stays on for phones */
+.viewer.zoomed { display: block; overflow: auto; overscroll-behavior: contain; touch-action: pan-x pan-y pinch-zoom; }
+.viewer.zoomed .viewer-backdrop { position: fixed; }
+.viewer.zoomed .viewer-page { width: 100%; height: auto; border-radius: 0; }
+.viewer.zoomed .viewer-page img { height: auto; border-radius: 0; cursor: grab; }
+.viewer.zoomed.dragging .viewer-page img { cursor: grabbing; }
+.viewer.zoomed .viewer-close, .viewer.zoomed .viewer-zoom { position: fixed; top: 12px; }
+.viewer.zoomed .viewer-close { right: 12px; }
+.viewer.zoomed .viewer-zoom { right: 62px; }
+.viewer-close {
+  position: absolute; top: -14px; right: -14px;
+  width: 40px; height: 40px; border-radius: 999px; border: 0;
+  background: #fff; color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0,0,0,.4);
+}
+@media (max-width: 600px) { .viewer-close { top: 8px; right: 8px; } .viewer-zoom { top: 8px; right: 56px; } }
+body.viewing { overflow: hidden; }
+/* the wall is the last screen: scrolling there spins it, so the page must not rubber-band (that shook the header) */
+html:has(main.issue), html:has(main.issue) body { overscroll-behavior-y: none; }
+
+.gallery-footer { border-top-color: rgba(255,255,255,.12); color: rgba(255,255,255,.6); }
+
+/* ---------- motion ---------- */
+/* hover: soft green rim light (the lift and the neighbours' push are done in js/wall.js) */
+/* the glow layer exists only on the hovered / focused page (a layer on all 45 turning pages costs frames) */
+.page.hot::after, .page:focus-visible::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 0 0 1.5px rgba(95, 191, 128, .85), 0 0 26px rgba(47, 163, 90, .45);
+  animation: rim-in var(--dur-ui) var(--ease-out) both;
+}
+@keyframes rim-in { from { opacity: 0; } }
+
+/* ambient: vignette, faint film grain, and a very slow light sweep. Paused off-screen / tab hidden. */
+.wall-fx { position: absolute; inset: 0; pointer-events: none; z-index: 2; overflow: hidden;
+  background: radial-gradient(ellipse 75% 70% at 50% 48%, transparent 55%, rgba(0, 0, 0, .55) 100%); }
+.wall-fx::before {
+  content: ""; position: absolute; inset: 0; opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.fx-sweep {
+  position: absolute; top: -10%; bottom: -10%; left: 0; width: 38%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .045) 50%, transparent);
+  transform: translateX(-110%);
+  animation: wall-sweep 18s linear infinite;
+}
+@keyframes wall-sweep { to { transform: translateX(290%); } }
+
+/* enlarged view: dimmed and blurred backdrop; closing never blocks the page underneath */
+.viewer-backdrop { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.viewer.closing { pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) { .fx-sweep { animation: none; display: none; } }

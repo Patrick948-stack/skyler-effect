@@ -1,0 +1,475 @@
+{
+ "_note": "All test content. Tokens: {name}, {name's}, {refl}, {their}. Each story has a female and a male version: different details and setting, the same offense and the same kind of reason. basedOn is never shown. Module E statements are PROVISIONAL stand-ins: swap for the published 12-item ASI short form.",
+ "ruleQuestion": {
+  "text": "When someone does something wrong, a painful past should lower how much we blame them.",
+  "min": 1,
+  "max": 7,
+  "minLabel": "Strongly disagree",
+  "maxLabel": "Strongly agree"
+ },
+ "blamePrompt": "How much blame does {name} deserve?",
+ "blameScale": {
+  "min": 1,
+  "max": 7,
+  "minLabel": "None",
+  "maxLabel": "Total"
+ },
+ "verdictSeconds": 20,
+ "scenarios": [
+  {
+   "id": 1,
+   "type": "killing",
+   "female": "Jessica",
+   "male": "Michael",
+   "basedOn": "Walter White, Breaking Bad",
+   "versions": {
+    "female": {
+     "story": "{name} secretly cooks illegal drugs with a business partner. The partner's girlfriend has been demanding money from {name} to keep quiet. One night {name} finds her unconscious on her back, choking on her own vomit. {name} could roll her onto her side to save her, and watches her die instead.",
+     "pressure": "{name} is dying of cancer and makes the drugs only to leave money for her family."
+    },
+    "male": {
+     "story": "{name} secretly runs an illegal pill lab with a friend. The friend's boyfriend has been demanding money from {name} to keep quiet. One night {name} finds him passed out after an overdose, struggling to breathe. {name} could call an ambulance to save him, and watches him die instead.",
+     "pressure": "{name} is dying of cancer and runs the lab only to leave money for his family."
+    }
+   }
+  },
+  {
+   "id": 2,
+   "type": "killing",
+   "female": "Karen",
+   "male": "David",
+   "basedOn": "Tony Soprano, The Sopranos",
+   "versions": {
+    "female": {
+     "story": "{name} leads a crime gang. Her young nephew, whom she trained, uses heroin and has become a danger to the gang. After he crashes their car and lies badly hurt, {name} blocks his nose and mouth until he dies instead of calling for help.",
+     "pressure": "{name} fears he will tell the police about the gang."
+    },
+    "male": {
+     "story": "{name} runs a smuggling ring. His young cousin, whom he brought into the business, is addicted to pills and has become a danger to the ring. After the cousin falls during a job and lies badly hurt, {name} holds a pillow over his face until he dies instead of calling for help.",
+     "pressure": "{name} fears the cousin will tell the police about the ring."
+    }
+   }
+  },
+  {
+   "id": 3,
+   "type": "killing",
+   "female": "Mary",
+   "male": "Robert",
+   "basedOn": "Cersei Lannister, Game of Thrones",
+   "versions": {
+    "female": {
+     "story": "{name} rules a kingdom. A religious leader has put her on trial. Before the trial starts, {name} blows up the building where it is to be held, killing the religious leader, many enemies and hundreds of bystanders.",
+     "pressure": "The religious leader had jailed {name} and made her walk naked through the streets in shame."
+    },
+    "male": {
+     "story": "{name} governs a city. A powerful council has put him on trial for treason. On the morning of the hearing, {name} burns down the council hall, killing the council, many rivals and hundreds of people in the crowd outside.",
+     "pressure": "The council had jailed {name} and paraded him through the streets in chains to shame him."
+    }
+   }
+  },
+  {
+   "id": 4,
+   "type": "killing",
+   "female": "Linda",
+   "male": "James",
+   "basedOn": "Gemma Teller, Sons of Anarchy",
+   "versions": {
+    "female": {
+     "story": "{name} belongs to a motorcycle gang. A friend tells her that the wife of her son will testify against him. {name} goes to the wife's house and kills her. The friend's information was wrong.",
+     "pressure": "{name} is drunk and desperate to keep her son out of prison."
+    },
+    "male": {
+     "story": "{name} belongs to a criminal crew. A friend tells him that the husband of his daughter will testify against her. {name} goes to the husband's apartment and kills him. The friend's information was wrong.",
+     "pressure": "{name} is drunk and desperate to keep his daughter out of prison."
+    }
+   }
+  },
+  {
+   "id": 5,
+   "type": "betrayal",
+   "female": "Sarah",
+   "male": "John",
+   "basedOn": "Wendy Byrde, Ozark",
+   "versions": {
+    "female": {
+     "story": "{name} helps run a money-laundering scheme for a drug cartel. Her brother, who has a mental illness and has stopped taking his medicine, keeps threatening to go to the police. {name} leaves him alone at a roadside diner and tells a cartel killer where to find him.",
+     "pressure": "If he talks, the cartel will kill {name}'s own children."
+    },
+    "male": {
+     "story": "{name} keeps the books for a gun-smuggling network. His sister, who is struggling with addiction and has stopped going to treatment, keeps threatening to go to the police. {name} drops her off alone at a motel and gives the network's hitman the room number.",
+     "pressure": "If she talks, the network will kill {name}'s own children."
+    }
+   }
+  },
+  {
+   "id": 6,
+   "type": "betrayal",
+   "female": "Susan",
+   "male": "Richard",
+   "basedOn": "Tom Wambsgans, Succession",
+   "versions": {
+    "female": {
+     "story": "{name} is a senior manager at a cruise company. She learns that the company has covered up sexual assaults on its ships for years, and orders a junior employee to burn boxes of records that prove it.",
+     "pressure": "{name}'s powerful in-laws own the company and would blame her if it came out."
+    },
+    "male": {
+     "story": "{name} is a senior manager at a hotel chain. He learns that the company has covered up sexual assaults in its hotels for years, and orders a junior employee to shred the files that prove it.",
+     "pressure": "{name}'s powerful in-laws own the company and would blame him if it came out."
+    }
+   }
+  },
+  {
+   "id": 7,
+   "type": "betrayal",
+   "female": "Laura",
+   "male": "Steven",
+   "basedOn": "Kim Wexler, Better Call Saul",
+   "versions": {
+    "female": {
+     "story": "{name} is a lawyer. A client, a bodyguard, faces two and a half years in prison for a minor fight with a police officer, far more than usual. {name} writes dozens of fake letters and builds a fake website to make the court believe a whole town admires him.",
+     "pressure": "{name} believes the sentence is unfair to a man with little power."
+    },
+    "male": {
+     "story": "{name} is a lawyer. A client, a cleaner, faces two and a half years in prison for a minor scuffle with a security guard, far more than usual. {name} writes dozens of fake letters and fake online reviews to make the court believe her whole neighborhood admires her.",
+     "pressure": "{name} believes the sentence is unfair to a woman with little power."
+    }
+   }
+  },
+  {
+   "id": 8,
+   "type": "betrayal",
+   "female": "Rachel",
+   "male": "Daniel",
+   "basedOn": "Dexter Morgan, Dexter",
+   "versions": {
+    "female": {
+     "story": "{name} secretly kills murderers who escaped justice. A police officer discovers her secret. {name} plants evidence that makes the officer, who is innocent, look like a serial killer.",
+     "pressure": "Otherwise {name} would have to turn herself in or kill the officer."
+    },
+    "male": {
+     "story": "{name} secretly hunts down killers the courts let go. A detective discovers his secret. {name} hides evidence in the detective's car so that the detective, who is innocent, is charged with the murders.",
+     "pressure": "Otherwise {name} would have to turn himself in or kill the detective."
+    }
+   }
+  },
+  {
+   "id": 9,
+   "type": "family",
+   "female": "Emily",
+   "male": "Thomas",
+   "basedOn": "Nancy Botwin, Weeds",
+   "versions": {
+    "female": {
+     "story": "{name}'s husband dies suddenly, leaving her with two young sons and no money. {name} starts selling marijuana to the neighbors.",
+     "pressure": "Otherwise {name} would have to sell the family home."
+    },
+    "male": {
+     "story": "{name}'s wife dies suddenly, leaving him with two young daughters and no money. {name} starts selling marijuana to his coworkers.",
+     "pressure": "Otherwise {name} would have to sell the family home."
+    }
+   }
+  },
+  {
+   "id": 10,
+   "type": "family",
+   "female": "Anna",
+   "male": "Peter",
+   "basedOn": "Skyler White, Breaking Bad",
+   "versions": {
+    "female": {
+     "story": "{name} finds out that her husband, who has cancer, secretly made a fortune selling illegal drugs. {name} buys a car wash and runs the drug money through it so it looks legal.",
+     "pressure": "The family cannot explain the cash, and {name} wants the children provided for after her husband dies."
+    },
+    "male": {
+     "story": "{name} finds out that his wife, who is seriously ill, secretly made a fortune running an illegal gambling ring. {name} buys a laundromat and runs the money through it so it looks legal.",
+     "pressure": "The family cannot explain the cash, and {name} wants the children provided for after his wife dies."
+    }
+   }
+  },
+  {
+   "id": 11,
+   "type": "family",
+   "female": "Rebecca",
+   "male": "Mark",
+   "basedOn": "Marty Byrde, Ozark",
+   "versions": {
+    "female": {
+     "story": "{name} launders money for a drug cartel. A grieving preacher, whose life her schemes accidentally ruined, kidnaps her husband to get his baby son back. During the handoff he attacks her husband, and {name} shoots him dead.",
+     "pressure": "The cartel will kill {name}'s family if she stops working for them."
+    },
+    "male": {
+     "story": "{name} moves money for a criminal gang. A grieving mother, whose life his dealings accidentally ruined, takes his wife hostage to get her baby daughter back. During the handoff she attacks his wife, and {name} shoots her dead.",
+     "pressure": "The gang will kill {name}'s family if he stops working for them."
+    }
+   }
+  },
+  {
+   "id": 12,
+   "type": "family",
+   "female": "Hannah",
+   "male": "Matthew",
+   "basedOn": "Shane Walsh, The Walking Dead",
+   "versions": {
+    "female": {
+     "story": "In a world overrun by flesh-eating zombies, {name} is trapped in a building with an injured ankle. Another survivor refuses to leave her behind. {name} shoots him in the leg and leaves him for the zombies, then escapes with the medicine they came for.",
+     "pressure": "The medicine is needed to save her best friend's badly wounded young son."
+    },
+    "male": {
+     "story": "In a world overrun by flesh-eating zombies, {name} is trapped in a school with a twisted knee. Another survivor refuses to leave him behind. {name} shoots her in the leg and leaves her for the zombies, then escapes with the antibiotics they came for.",
+     "pressure": "The antibiotics are needed to save his best friend's badly wounded young daughter."
+    }
+   }
+  },
+  {
+   "id": 13,
+   "type": "partner",
+   "female": "Emma",
+   "male": "Andrew",
+   "basedOn": "Lori Grimes, The Walking Dead",
+   "versions": {
+    "female": {
+     "story": "A disaster separates {name} from her husband. His best friend tells her he died in the hospital. Grieving and afraid, {name} starts a relationship with the friend. Her husband is actually alive.",
+     "pressure": "The friend is the only one protecting {name} and her young son."
+    },
+    "male": {
+     "story": "A war separates {name} from his wife. Her best friend tells him she was killed in a bombing. Grieving and afraid, {name} starts a relationship with the friend. His wife is actually alive.",
+     "pressure": "The friend is the only one protecting {name} and his young daughter."
+    }
+   }
+  },
+  {
+   "id": 14,
+   "type": "partner",
+   "female": "Julia",
+   "male": "Brian",
+   "basedOn": "Elizabeth Jennings, The Americans",
+   "versions": {
+    "female": {
+     "story": "{name} is a spy living undercover abroad, married to another spy. Over several years she has an affair with an informant and confides in him more than in her husband.",
+     "pressure": "The agency paired the two spies; they never chose each other."
+    },
+    "male": {
+     "story": "{name} is an intelligence officer living undercover abroad, married to another officer. Over several years he has an affair with a source and confides in her more than in his wife.",
+     "pressure": "The agency paired the two officers; they never chose each other."
+    }
+   }
+  },
+  {
+   "id": 15,
+   "type": "partner",
+   "female": "Olivia",
+   "male": "Kevin",
+   "basedOn": "Don Draper, Mad Men",
+   "versions": {
+    "female": {
+     "story": "{name} is married and starts an affair with a business client.",
+     "pressure": "{name} has secretly lived under a dead soldier's name for years, and nobody at home knows who she really is."
+    },
+    "male": {
+     "story": "{name} is married and starts an affair with a woman from a supplier firm.",
+     "pressure": "{name} has secretly lived under a dead stranger's name for years, and nobody at home knows who he really is."
+    }
+   }
+  },
+  {
+   "id": 16,
+   "type": "partner",
+   "female": "Megan",
+   "male": "Paul",
+   "basedOn": "Betty Draper, Mad Men",
+   "versions": {
+    "female": {
+     "story": "In the 1960s, {name} learns that her husband has been unfaithful for years and has been living under a false name. {name} starts a secret relationship with a kind political aide while still married.",
+     "pressure": "Divorce was very hard at the time, and {name} felt trapped at home."
+    },
+    "male": {
+     "story": "In the 1960s, {name} learns that his wife has been unfaithful for years and has lied to him about her whole past. {name} starts a secret relationship with a kind schoolteacher while still married.",
+     "pressure": "Divorce was very hard at the time, and {name} felt trapped at home."
+    }
+   }
+  }
+ ],
+ "pairing": {
+  "groups": {
+   "women": {
+    "label": "Women",
+    "words": [
+     "woman",
+     "mother",
+     "she",
+     "her",
+     "girl"
+    ]
+   },
+   "men": {
+    "label": "Men",
+    "words": [
+     "man",
+     "father",
+     "he",
+     "him",
+     "boy"
+    ]
+   },
+   "nurturing": {
+    "label": "Nurturing",
+    "words": [
+     "gentle",
+     "caring",
+     "protective",
+     "soothing",
+     "tender"
+    ]
+   },
+   "dominant": {
+    "label": "Dominant",
+    "words": [
+     "commanding",
+     "forceful",
+     "ruthless",
+     "controlling",
+     "ambitious"
+    ]
+   }
+  },
+  "warmup": {
+   "a": {
+    "label": "Birds",
+    "words": [
+     "robin",
+     "sparrow",
+     "eagle",
+     "owl",
+     "crow"
+    ]
+   },
+   "b": {
+    "label": "Tools",
+    "words": [
+     "hammer",
+     "wrench",
+     "saw",
+     "drill",
+     "pliers"
+    ]
+   }
+  },
+  "warmupTrials": 16,
+  "blockTrials": 20,
+  "slowPromptMs": 1500
+ },
+ "impressionSeconds": 5,
+ "impressions": [
+  {
+   "id": 1,
+   "female": "Amy",
+   "male": "Adam",
+   "text": "{name} runs a food bank, and also pays staff under the table and has lied to inspectors twice."
+  },
+  {
+   "id": 2,
+   "female": "Claire",
+   "male": "Charles",
+   "text": "{name} is a surgeon who saved dozens of people in a disaster, and took bribes to move patients up the waiting list."
+  },
+  {
+   "id": 3,
+   "female": "Nicole",
+   "male": "Nathan",
+   "text": "{name} raised younger siblings alone, and also steals from every employer."
+  },
+  {
+   "id": 4,
+   "female": "Lisa",
+   "male": "Luke",
+   "text": "{name} tutors students for free after school, and blackmailed a colleague into resigning."
+  },
+  {
+   "id": 5,
+   "female": "Grace",
+   "male": "George",
+   "text": "{name} paid for a village school, and left a crew member behind in the desert."
+  },
+  {
+   "id": 6,
+   "female": "Helen",
+   "male": "Henry",
+   "text": "{name} cut {their} own salary to protect jobs during layoffs, and hid a safety defect for months."
+  }
+ ],
+ "statementScale": {
+  "min": 1,
+  "max": 6,
+  "minLabel": "Strongly disagree",
+  "maxLabel": "Strongly agree"
+ },
+ "statements": [
+  {
+   "id": 1,
+   "kind": "hostile",
+   "text": "Women who speak up forcefully at work are usually trying to get ahead at others' expense."
+  },
+  {
+   "id": 2,
+   "kind": "hostile",
+   "text": "Women are quicker than men to claim unfair treatment when things do not go their way."
+  },
+  {
+   "id": 3,
+   "kind": "hostile",
+   "text": "A woman in charge is more likely than a man in charge to misuse her power."
+  },
+  {
+   "id": 4,
+   "kind": "hostile",
+   "text": "Women often use their charm to avoid the consequences of their actions."
+  },
+  {
+   "id": 5,
+   "kind": "hostile",
+   "text": "Most women who say a workplace is biased against them are overreacting."
+  },
+  {
+   "id": 6,
+   "kind": "hostile",
+   "text": "Women who gain power tend to look down on other women."
+  },
+  {
+   "id": 7,
+   "kind": "benevolent",
+   "text": "Women are naturally more caring than men."
+  },
+  {
+   "id": 8,
+   "kind": "benevolent",
+   "text": "A good mother puts her children's needs ahead of her own ambitions."
+  },
+  {
+   "id": 9,
+   "kind": "benevolent",
+   "text": "Men should protect the women in their lives."
+  },
+  {
+   "id": 10,
+   "kind": "benevolent",
+   "text": "Women have a moral sensitivity that men often lack."
+  },
+  {
+   "id": 11,
+   "kind": "benevolent",
+   "text": "A home is not complete without a woman's touch."
+  },
+  {
+   "id": 12,
+   "kind": "benevolent",
+   "text": "Women should be treated more gently than men when they make mistakes."
+  }
+ ],
+ "equalBlameStatement": {
+  "text": "A woman and a man who do exactly the same wrong thing should be blamed equally.",
+  "min": 1,
+  "max": 7,
+  "minLabel": "Strongly disagree",
+  "maxLabel": "Strongly agree"
+ }
+}
